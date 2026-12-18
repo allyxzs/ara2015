@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Gait exoskeleton walk",
+   "assistance_pct": 65,
+   "repetitions": 42,
+   "fatigue_pct": 38,
+   "balance_support_pct": 80
+  },
+  {
+   "name": "Arm therapy robot",
+   "assistance_pct": 50,
+   "repetitions": 55,
+   "fatigue_pct": 30,
+   "balance_support_pct": 45
+  },
+  {
+   "name": "Balance platform training",
+   "assistance_pct": 35,
+   "repetitions": 30,
+   "fatigue_pct": 25,
+   "balance_support_pct": 95
+  },
+  {
+   "name": "Hand rehabilitation glove",
+   "assistance_pct": 70,
+   "repetitions": 58,
+   "fatigue_pct": 42,
+   "balance_support_pct": 30
+  },
+  {
+   "name": "Treadmill with body-weight support",
+   "assistance_pct": 55,
+   "repetitions": 36,
+   "fatigue_pct": 48,
+   "balance_support_pct": 88
+  }
+ ]
+}
